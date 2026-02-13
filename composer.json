@@ -1,0 +1,16 @@
+{
+    "name": "user/event",
+    "autoload": {
+        "psr-4": {
+            "User\\Event\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "my event"
+        }
+    ],
+    "require": {
+        "endroid/qr-code": "^4.6"
+    }
+}

@@ -1,0 +1,30 @@
+.manage .content_1{padding: 0 1%; margin: 0;  }
+.manage .content_1 img{border: 1px solid rgb(68, 137, 177) ; border-radius: 5px; box-shadow: 0 8px 20px 5px rgba(0, 0, 0, 0.5) }
+.manage .nav{display: flex; background-color: black; color: #fff; align-items: center;  padding: 0 1%; margin: 0 0 0.1% 0;}
+.manage .nav .form_search .search_event{ width: 35vh;  height: 4.5vh; outline: none;}
+.manage .nav .add { align-items: center; background-color:rgb(68, 137, 177) ; padding: 0 0.5%; cursor: pointer;}
+.manage .nav .add span{ position: relative; bottom: 1vh;}
+.manage .nav .btn_list{ background-color: green; height: 4.5vh; padding: 0 0.5%; cursor: pointer;}
+.manage .nav .btn_list p{ position: relative; bottom: 1vh; }
+.manage .title_list{background-color: #333; color: #fff; text-align: center; padding: 0.1% 0; }
+
+.manage table{border-collapse:collapse;}
+.manage table thead{font-size:14px ;}
+/* .manage thead td{border-left:1px solid white ; } */
+.manage table tbody{font-size:12px ;}
+.manage table tr{height: 40px;text-align: center;}
+.manage table tr:hover td{background-color: rgb(174, 175, 175);}
+.manage table td{width: 100px;background-color: #fff;}
+.manage table tr:nth-child(odd) td{background-color: #f0f0f0;}
+.manage table tr:nth-child(odd):hover td{background-color: rgb(174, 175, 175);}
+.manage table .settings{position: relative;top:2px;margin-right: 2px;filter:hue-rotate(140deg);cursor: pointer;}
+.manage table .list_setting {position: relative;display: inline-block;}
+.manage table .menu {display: none;position: absolute;top: 1.5vh; left: 0;background-color: white;border: 1px solid #ccc;border-radius: 5px;box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);padding: 5px 0;width:20vh;z-index: 10;}
+.manage table .menu .content_list_setting {display: flex; align-items: center; padding: 5px;cursor: pointer;transition: background 0.3s; border-bottom: 1px solid #d3d3d3; border-top: 1px solid #d3d3d3;}
+.manage table .menu .content_list_setting:nth-child(1) {border-bottom:none}
+.manage table .menu .content_list_setting:hover {background: #bdbcbc;}
+.manage table .menu .content_list_setting img {margin-right: 8%;}
+.manage table .menu .content_list_setting .edit {filter: invert(18%) sepia(100%) saturate(5000%) hue-rotate(-50deg) brightness(90%) contrast(150%);}
+.manage_billeterie .table_ticket_office tbody td{width: 6%;}
+.manage_organisateur .table_organizer .tbodyOrganizer td{width: 28vh;}
+.manage_participant .table_participant tbody td{width: 36.5vh;}

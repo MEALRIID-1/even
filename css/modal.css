@@ -1,0 +1,59 @@
+/* #setting{} */
+.modal{background-color: transparent; display: none; position: fixed;  width: 100%; height: 100%; z-index: 9999999999999999999;}
+/* .modal_edit{background-color: none; z-index: 9999999999999999999;} */
+.modal .setting{background-color: #fff; display: flex; width: 150vh; position: absolute;top:0; left: 15%; z-index: 9999999999999999999; box-shadow: 0 8px 20px 5px rgba(255, 255, 255, 0.8); max-height: 100vh; overflow: auto; }
+.modal .setting .aside_setting{width: 35vh; height: 150vh; padding: 5.5% 0; text-align: center; background-color: #ceccccbb; }
+.modal .setting .aside_setting li{cursor: pointer; list-style-type: none; line-height: 30px ;padding: 1%; border-bottom: 1px solid rgba(138, 136, 136, 0.774);}
+.modal .setting .aside_setting li:hover{background-color: #7a797994;}
+.modal .setting .aside_setting li:first-child{ border-top: 1px solid rgba(138, 136, 136, 0.774);}
+.modal .setting .aside_setting li a{ text-decoration: none; color: black;}
+.modal .setting .contain_setting{ width: 120vh; }
+.modal .setting .contain_setting .contain_setting_title{display: flex; justify-content: space-between; align-items: center; position: relative; padding:1%; background-color: #ceccccbb; height: 10vh;}
+.modal .setting .contain_setting .contain_setting_title h3{ text-align: center; margin: 0; flex-grow: 1;}
+.modal .setting .contain_setting .contain_setting_title img{position: absolute; right: 2%; cursor: pointer; padding: 1%;}
+.modal .setting .contain_setting .contain_setting_title img:hover{background-color: rgb(243, 195, 195);}
+.modal .setting .email section{ text-align: left; position: relative; top: 5%; padding: 5% 0 5% 35%;border: 1px solid #ddd;border-radius: 5px;background-color: white;}
+.modal .setting .email h2{ font-size: 1.5em; margin-bottom: 10px;}
+.modal .setting .email p{  margin-bottom: 1%; font-size: 1em;color: #333;}
+.modal .setting .email .sub-title{ margin-top: 3%; font-weight: 800;}
+.modal .setting .email button{  background-color: #f0f0f0; border: 1px solid #ccc; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 1em;}
+.modal .setting .email button:hover{ background-color: #e0e0e0;}
+.modal .setting .pwd .container {position: relative; top: 5%;left: 20%;  width: 400px;padding: 20px; }
+.modal .setting .pwd .container h1{  font-size: 2em; margin-bottom: 10px; color: #333;}
+.modal .setting .pwd .container p{  margin-bottom: 15px; color: #666; font-size: 1em;}
+.modal .setting .pwd .container label{   display: block; margin-bottom: 5px; color: #333; font-weight: bold;}
+.modal .setting .pwd .container input[type="password"]{   width: 100%;padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+.modal .setting .pwd .container input[type="password"]:focus{   outline: none;border-color: #007bff; box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); }
+.modal .setting .pwd .container button{  background-color: #dc3545;  color: white; padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 1.1em; width: 100%;  }
+.modal .setting .pwd .container button:hover{   background-color: #c82333;}
+.modal .setting .pwd .container .asterisk {color: red;}
+.modal .setting .contain_setting .contain_form{padding: 5% 1%;}
+.modal .setting .contain_setting .contain_form h3{margin-bottom: 2%;}
+.modal .setting .contain_setting .contain_form label{display: block; margin-bottom: 5px; color: #555;}
+.modal .setting .contain_setting .contain_form input{width: 45vh; padding: 10px 20px; border: 1px solid #ccc; border-radius: 5px; font-size: 14px; transition: border-color 0.3s ease;}
+.modal .setting .contain_setting .contain_form  input:focus{border-color: #000000; outline: none;box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);}
+.modal .setting .contain_setting .contain_form .profil_form{margin: 0 5%;}
+.modal .setting .contain_setting .contain_form .contact_form{margin: 5% 5%;}
+.modal .setting .contain_setting .contain_form .adresse_form{margin: 5% 5%;}
+.modal .setting .contain_setting .contain_form .contain{display: flex; justify-content: space-between; margin-bottom: 2%; }
+.modal .setting .contain_setting .contain_form .btn_save{ background-color: rgba(255, 0, 0, 0.651); color: #fff; font-size: 20px; font-weight: bold; position: relative; left: 30%; cursor: pointer;}
+.modal .setting .contain_setting .contain_form .btn_save:hover{ background-color: red;}
+.photo-frame { margin-top: 10px; width: 100px; height: 100px; border: 1px solid #ccc; display: flex; justify-content: center; align-items: center; background-color: #f9f9f9; } 
+.photo-frame img { max-width: 100%; max-height: 100%; } 
+/* ----------modal manage--------------------- */
+.modal .modal_manage{background-color: #fff; display: flex; width: 120vh; position: absolute;top:0; left: 23%; z-index: 9999999999999999999; box-shadow: 0 8px 20px 5px rgba(0, 0, 0, 0.5); max-height: 100vh; overflow: auto;}
+.modal .modal_manage .content_modal{width: 100%;}
+.modal .modal_manage .content_modal form{padding: 1% 0 8% 0;}
+.modal .modal_manage .content_modal form div{padding: 1% 0;}
+.modal .modal_manage .content_modal form div:nth-child(odd){ background-color: #f0f0f0;}
+.modal .modal_manage .content_modal .contain_modal_title {display: flex; justify-content: space-between; align-items: center; position:static; padding:1%; background-color: #333; height: 7vh;}
+.modal .modal_manage .content_modal .contain_modal_title h3{color:#fff; text-align: center; margin: 0; flex-grow: 1;}
+.modal .modal_manage .content_modal .contain_modal_title img{cursor: pointer; padding: 1%;}
+.modal .modal_manage .content_modal .contain_modal_title img:hover{background-color: rgb(243, 195, 195);}
+/* .modal .modal_manage .content_modal small{color:rgb(135, 209, 243)} */
+.modal .modal_manage .content_modal small,label {display: block;margin: 0 5%}
+.modal .modal_manage .content_modal input,textarea,select {width: 90%;padding: 8px;margin: 0 5%;border: 1px solid #ccc;border-radius: 5px;box-sizing: border-box; transition: border-color 0.3s ease;}
+.modal .modal_manage .content_modal input:focus ,textarea:focus ,select:focus {border-color: #000000; outline: none;box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);}
+.modal .modal_manage .content_modal button[type="submit"] {float: right; background-color:rgba(255, 0, 0, 0.651); color: #fff; font-size: 20px; font-weight: bold;padding: 10px 20px;margin: 1% 5% 0 0; border: none;border-radius: 4px;cursor: pointer;}
+.modal .modal_manage .content_modal button[type="submit"]:hover {background-color: red}
+.modal .modal_manage .content_modal fieldset{border-radius: 5px;margin-bottom: 2%;}

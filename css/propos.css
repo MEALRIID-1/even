@@ -1,0 +1,164 @@
+ /* Style général de la page */
+ body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.title_propos {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.content_propos {
+    padding: 40px 20px;
+}
+
+.section {
+    width: 100%; /* Chaque section occupe 100% de la largeur */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    box-sizing: border-box;
+    margin-bottom: 40px; /* Espace entre les sections */
+}
+
+.section h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.section p {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Animation de l'histoire */
+.about-history {
+    font-style: italic;
+    font-size: 1.2em;
+    color: #444;
+    padding: 20px;
+    background-color: #e7f7ff;
+    border-left: 5px solid #ff0000;
+    border-right: 5px solid #ff0000;
+    border-bottom: 5px solid #575a5e34;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+}
+
+.about-history:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Section équipe */
+.team-container {
+    display: flex; 
+   justify-content: space-between;
+    
+}
+
+.team-member {
+    width: 50%; /* Chaque membre occupe 100% de la largeur */
+    background-color: #fff;
+    padding: 20px;
+    margin: 0 1%;
+    text-align: center;
+    border-radius: 8px;
+    border-left: 5px solid #ff0000;
+    border-right: 5px solid #ff0000;
+    border-bottom: 5px solid #575a5e34;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    margin-bottom: 20px; /* Espace entre les membres */
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.team-member h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.team-member p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* Section valeurs */
+.values {
+    display: flex; 
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.value-item {
+    width: 50%; 
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    border-left: 5px solid #ff0000;
+    border-right: 5px solid #ff0000;
+    border-bottom: 5px solid #575a5e34;
+    padding: 20px;
+    margin: 0 1% ;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 20px; /* Espace entre les valeurs */
+}
+
+.value-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.value-item h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.value-item p {
+    font-size: 1rem;
+    color: #666;
+}
+
+
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .section {
+        width: 100%;
+    }
+
+    .team-member, .value-item {
+        width: 100%;
+    }
+
+}

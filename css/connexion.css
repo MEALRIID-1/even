@@ -1,0 +1,7 @@
+.container{height: 92vh; padding: 20px 40px;}
+.container .login-form .form-group select { width: 100%; padding: 10px 20px; border: 1px solid #ccc; border-radius: 5px; font-size: 14px; transition: border-color 0.3s ease;}
+.container .login-form .form-group select:focus {border-color: #000000; outline: none;box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);}
+.container .design_1{position: absolute;right: 80%; bottom: 69%; width: 20%; padding: 20% 10%; background-color:#fff; border-radius: 50%; z-index: -1;}
+.container .design_2{position: absolute;left: 80%; top: 69%; width: 20%; padding: 20% 10%; background-color: #fff; border-radius: 50%;z-index: -1;}
+.container .error{font-size: 10px; color: red;}
+.container .success{font-size: 10px; color: rgb(64, 0, 255);}

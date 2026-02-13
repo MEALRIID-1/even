@@ -1,0 +1,198 @@
+
+@font-face {
+    font-family: 'Montserrat-Bold';
+    src: url(../font/Montserrat-Bold.ttf); 
+}
+@font-face {
+   font-family: 'Roboto-Light';
+    src: url(../font/Roboto-Light.ttf); 
+}
+@font-face {
+    font-family: 'Rajdhani-Medium';
+    src: url(../font/Rajdhani-Medium.ttf);
+}
+@font-face {
+    font-family: 'Rajdhani-SemiBold';
+    src: url(../font/Rajdhani-SemiBold.ttf);
+}
+@font-face {
+    font-family: 'Rajdhani-Regular';
+    src: url(../font/Rajdhani-Regular.ttf);
+}
+@font-face {
+    font-family: 'Roboto-Medium';
+    src: url(../font/Roboto-Medium.ttf);
+}
+@font-face {
+    font-family: 'Rajdhani-Bold';
+    src: url(../font/Rajdhani-Bold.ttf);
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.content-map{
+    /* position: relative;
+    bottom: 50px;
+    z-index: 1 */
+}
+
+.map{
+    background-color: #777676;
+}
+.content-header{
+    margin:  100px 0px 0px 100px;
+    color: #fff;
+}
+.logo-page-lien a{
+   margin-bottom: -12px;
+   padding: 15px 10px 10px 10px;
+}
+.logo-page-lien{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    position: fixed;
+    right: 1%;
+    bottom: 25%;   
+}
+.logo-page-lien img{
+    width: 50px;
+    height: auto;
+}
+.logo-page-lien:hover{
+    transform: scale(1.1); 
+}
+.lien-1{
+    transition: transform 0.3s ease-in-out; 
+}
+.lien-1:hover{
+    transform: scale(1.2);
+}
+.lien-2-id-1{
+    position: relative;
+    right: 40px;
+}
+.lien-2{
+    transition: transform 0.3s ease-in-out; 
+}
+.lien-2:hover{
+    transform: scale(1.2);
+}
+.lien-3-id-2{
+    position: relative;
+    right: 60px;
+}
+.lien-3{
+    transition: transform 0.3s ease-in-out; 
+}
+.lien-3:hover{
+    transform: scale(1.2);
+}
+.lien-4-id-3{
+    position: relative;
+    right: 40px;
+}
+.lien-4{
+    transition: transform 0.3s ease-in-out;
+}
+.lien-4:hover{
+    transform: scale(1.2);
+}
+
+.lien-5{
+    transition: transform 0.3s ease-in-out; 
+}
+.lien-5:hover{
+    transform: scale(1.2);
+}
+.title{
+    font-size: 30px;
+    margin: 20px 0px 15px 100px ;
+    color: red;
+    border-left: 4px solid red;
+    padding-left: 4px;
+    font-family: Rajdhani-Bold;
+}
+.content-header-2{ 
+    display: flex;
+    margin: 0px 200px 0px 150px;
+    padding-bottom: 50px;
+}
+.header-2 .content-phone li {
+    list-style-type: none;
+    margin-bottom: 2px;
+}
+.header-2 a{
+    text-decoration: none;
+}
+.contact-1{
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+    padding: 15px 0px 50px 0px;
+    width: 600px;
+}
+.contact-2{
+    width: 600px;
+}
+.img-contact{
+    margin: 15px 0px 0px 10px;
+}
+.title-contact{
+    position: relative;
+    bottom:10px ;
+    margin-left:20px;
+    font-size: 30px;
+    font-family: Rajdhani-Medium;
+    color: #3a3939;
+}
+.write{
+    font-family: Rajdhani-Bold;
+    font-size: 28px;
+}
+.text-mail{
+    font-family: Rajdhani-Bold;
+    font-size: 28px;
+}
+.content-phone{
+    padding-left: 8%;
+    color: #474646;
+    font-family:Rajdhani-Regular;
+}
+.content-phone a{
+    text-decoration: none;
+}
+.contact-phone-ico{
+    position: relative;
+    top: 5px;
+    margin-left: 3px;
+}
+.lien-contact-ico{
+    margin-left: 15px;
+}
+.logo-suivre{
+    padding-left: 20PX;
+}
+.logo-suivre:hover{
+    transform: scale(1.1);
+}
+.sub-title-adresse{
+    padding-left: 30px;
+    font-family: Rajdhani-SemiBold;
+}
+.content-sub-title-adresse{
+    padding-left: 30px;
+    color: #474646;
+    font-family:Rajdhani-Regular;
+}
+.form{
+    padding: 10px 0px 25px 10px;
+}
+.champ-input{width: 90%;padding: 8px;margin: 1% 5%;border: 1px solid #ccc;border-radius: 5px;box-sizing: border-box; transition: border-color 0.3s ease;}
+.msg{width: 90%; padding: 8px;margin: 1% 5%;border: 1px solid #ccc;border-radius: 5px;box-sizing: border-box; transition: border-color 0.3s ease;}
+.champ-input:focus{border-color: #000000; outline: none;box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);}
+.msg:focus{border-color: #000000; outline: none;box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);}
+.btn-submit{width: 20%;margin-left: 5%; height: 50px;background-color: red;font-size: 18px;padding: 10px;background: #ED1C24 none repeat scroll 1% 1%;border: 1px solid #AAA;color: #FFF;cursor: pointer;font-family: Rajdhani,Arial,Lucida,sans-serif;transition: all 0.5s ease-in-out 0s;-moz-transition:all 0.3s ease-in-out;-o-transition:all 0.3s ease-in-out;-webkit-transition:all 0.3s ease-in-out;}
+.btn-submit:hover{box-shadow:inset 0px 0px 10px #000000;}
+.header-3{background-color: #dcdcdc; height: 5px; margin-bottom: 1%;}

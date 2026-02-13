@@ -1,0 +1,13 @@
+.manage_complement header {background: #333;color: white;padding: 20px;text-align: center;}
+.manage_complement h1 {margin: 0;}
+.manage_complement main {padding: 20px;}
+.manage_complement main .content_add_service{display: flex; justify-content: space-between; padding: 0 10%;}
+.manage_complement main .content_add_service .add{width: 70vh;}
+.manage_complement main section {margin-bottom: 20px;background: white;padding: 15px;border-radius: 5px;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);}
+.manage_complement main form {margin-bottom: 20px;}
+.manage_complement main form label {display: block;margin: 10px 0 5px;}
+.manage_complement main form input {width: 60%;padding: 8px;margin-bottom: 10px;border: 1px solid #ccc;border-radius: 5px;}
+.manage_complement main form button {background-color: rgba(255, 0, 0, 0.651);color: white;border: none;padding: 10px 15px;border-radius: 5px;cursor: pointer;}
+.manage_complement main form button:hover {background-color: red;}
+.manage_complement main ul {list-style-type: none;padding: 0;}
+.manage_complement main ul li {padding: 10px;border-bottom: 1px solid #ddd;}

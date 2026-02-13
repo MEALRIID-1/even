@@ -1,0 +1,12 @@
+.manage_communication header {background: #333;color: white;padding: 20px;text-align: center; margin-bottom: 4%;}
+.manage_communication header h1 {margin: 0;}
+.manage_communication .container {max-width: 150vh;margin: 0 auto; display: flex; justify-content:space-between;}
+.manage_communication .card {background-color: white; width:70vh ; border-radius: 5px;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);margin-bottom: 20px;}
+.manage_communication .card-header {background-color: #007bff;color: white;padding: 10px;border-top-left-radius: 5px;border-top-right-radius: 5px;}
+.manage_communication .card-body {padding: 20px;}
+.manage_communication label {display: block;margin-bottom: 5px;}
+.manage_communication input[type="text"],input[type="file"], textarea {width: 85%;padding: 10px;margin-bottom: 15px;margin-left: 5%; border: 1px solid #ccc;border-radius: 4px;}
+/* .manage_communication input[type="file"] {margin-bottom: 15px; border: 1px solid #ccc;border-radius: 4px;} */
+.manage_communication button {background-color: rgba(255, 0, 0, 0.651);color: white;border: none;padding: 8px 15px; margin: 2% 0 0 5%;  border-radius: 5px;cursor: pointer;}
+.manage_communication button:hover {background-color: red;}
+.manage_communication #emailResult, #socialResult {margin-top: 15px;color: green;}

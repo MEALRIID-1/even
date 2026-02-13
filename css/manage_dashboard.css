@@ -1,0 +1,20 @@
+.manage_dashboard header {background: #333;color: white;padding: 20px;text-align: center; }
+.manage_dashboard h1 { margin: 0;}
+.manage_dashboard main {padding: 20px;}
+.manage_dashboard main #date-filter-form{display: flex; align-items: center;}
+.manage_dashboard section {margin-bottom: 20px;background: white;padding: 15px;border-radius: 5px;box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);}
+.manage_dashboard h2 {border-bottom: 2px solid #007BFF;padding-bottom: 10px;}
+.manage_dashboard #stats {display: flex;justify-content:space-around;}
+.manage_dashboard #stats div:nth-child(1){background-color: #4fb3cc;}
+.manage_dashboard #stats div:nth-child(2){background-color: #bd5f5f;}
+.manage_dashboard #stats div:nth-child(3){background-color: rgb(54, 201, 145);}
+.manage_dashboard .stat-item {flex: 1;text-align: center;padding: 15px;border: 1px solid #000;border-radius: 5px;margin-left:1% ;}
+.manage_dashboard .stat-item h3 {margin: 10px 0;}
+.manage_dashboard #events-table {width: 100%;border-collapse: collapse;}
+.manage_dashboard #events-table th, #events-table td {border: 1px solid #ddd;padding: 8px;text-align: left;}
+.manage_dashboard #events-table th {background-color: #007BFF;color: white;}
+.manage_dashboard form {margin-bottom: 20px;}
+.manage_dashboard form label {margin-right: 10px;}
+.manage_dashboard form input {margin-right: 10px;}
+.manage_dashboard form button {background-color: rgba(255, 0, 0, 0.651);color: white;border: none;padding: 8px 15px;border-radius: 5px;cursor: pointer;}
+.manage_dashboard form button:hover {background-color:red;}

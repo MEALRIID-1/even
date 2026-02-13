@@ -1,0 +1,26 @@
+main .baniere .img_baniere{ width: 122vh;}
+main .nav form{margin: 3% 0 2% 5%;}
+main .nav .btn_search{ padding: 0.5%; border-right: none; cursor: pointer; background-color: red; color: #fff;}
+main .nav .search{width: 30%; padding: 0.5%; position: relative; right: 0.5%; border-left: none; outline: none;}
+main .nav .nav-links{list-style-type: none; display: flex;}
+main .nav .nav-links a{color:#000; text-decoration: none; padding: 5px 10px;  transition: background-color 0.3s;}
+main .nav .nav-links a:hover{text-decoration: underline;}
+main .nav .nav-links li{margin-left: 20px;}
+main .containt_event{padding-top: 5%; background-color: rgba(0, 0, 0, 0.1);}
+main .event{ margin-bottom: 5%;}
+main .event .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; padding: 0 20px 20px 20px;} 
+main .event h3 {font-size: 25px; margin-bottom: 2%; padding-left: 80px;} 
+main .event .grid-item { position: relative; cursor: pointer;} 
+main .event .grid-item .img_grid{width:45.5vh; height: 20vh; overflow: hidden; position: relative; border-radius: 20px 20px 5px 5px;} 
+main .event .grid-item img {width: 100%; height: 100%; object-fit: cover;object-position: center; display: block;  transition: transform 0.3s ease;}
+main .event .grid-item .item_share_like {display: inline-flex; justify-content: end; position: absolute;bottom: 0; left: 0; right: 0; margin: 2% 4%;opacity: 0; transition: opacity 0.5s ease; }
+main .event .grid-item .item_share_like a{width:12%; height: auto; padding: 3%;margin-left: 2%; background-color: #fff; border-radius: 50% ;}
+main .event .grid-item:hover .item_share_like {opacity: 1;} 
+main .event .grid-item:hover img { transform: scale(1.05); }
+main .event .overlay {width: 45.5vh; padding: 15px; color: #000; transition: opacity 0.5s ease; }
+main .event .grid-item:hover .overlay {background-color: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.2); opacity: 1; border-radius: 0 0 20px 20px;} 
+/* main .event .overlay:hover { border-radius: 0 0 20px 20px;} */
+main .event .overlay h2 {font-size: 1.2em; margin-bottom: 5px; color: #000;}
+main .event .overlay p {font-size: 0.9em; margin-bottom: 8px;}
+ 
+  

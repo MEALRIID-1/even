@@ -1,0 +1,19 @@
+/* styles.css */
+body {font-family: 'Arial', sans-serif; background-image: url("../images/futuristic-dark-hexagon-pattern-with-red-lights-vector-51538848.jpg"); background-size: cover;  background-position: center; background-repeat: no-repeat; background-attachment: fixed; background-color: rgba(0, 0, 0, 0.5);display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;}
+.container {position: relative; background-color: #ffffff; border-radius: 12px;  padding: 40px; width: 30%; transition: transform 0.3s ease, box-shadow 0.3s ease;}
+.container:hover {transform: translateY(-10px); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);}
+.container .login-form h2 {text-align: center; margin-bottom: 20px; color: #333; font-weight: bold;}
+.container .login-form .form-group {margin-bottom: 15px; position: relative; /* Pour positionner les icônes */}
+.container .login-form .form-group label { display: block; margin-bottom: 5px; color: #555;}
+.container .login-form .form-group input { width: 90%; padding: 10px 20px; border: 1px solid #ccc; border-radius: 5px; font-size: 14px; transition: border-color 0.3s ease;}
+.container .login-form .form-group input:focus {border-color: #000000; outline: none;box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);}
+/* .input-icon {position: absolute; left: 10px; top: 50%; transform: translateY(-50%); font-size: 18px; color: #aaa; } */
+.container .login-form button {width: 100%;padding: 10px;background-color: rgba(255, 0, 0, 0.527);color: white;border: none;border-radius: 5px;font-size: 16px;cursor: pointer;transition: background-color 0.3s ease, transform 0.2s ease;}
+.container .login-form button:hover {background-color: #fc4c4c;transform: scale(1.02);}
+.container .login-form .message {text-align: center;margin-top: 15px;}
+.container .login-form .message a {color: #ff0000;text-decoration: none;}
+.container .login-form .message a:hover {text-decoration: underline;}
+.container .design_1{position: absolute;right: 80%; bottom: 80%; width: 20%; padding: 20% 10%; background-color:#fff; border-radius: 50%; z-index: -1;}
+.container .design_2{position: absolute;left: 80%; top: 80%; width: 20%; padding: 20% 10%; background-color: #fff; border-radius: 50%;z-index: -1;}
+
+

@@ -1,0 +1,37 @@
+/* Styles généraux */
+/* .container { width: 90%; max-width: 1200px; margin: 20px auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); } */
+.manage_finance { padding: 2%; background-color: #e6e4e4;}
+.manage_finance h2 { text-align: center; color: #333; }
+/* Disposition des colonnes */
+.manage_finance .row { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.manage_finance .col-md-4 { width: 32%; min-width: 300px;  padding: 1%; background-color: #fff; box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3), 0px 0px 20px rgba(0, 0, 0, 0.2), 0px -3px 10px rgba(0, 0, 0, 0.1);}
+.manage_finance .col-md-8 { width: 65%; min-width: 600px; height: 50vh; background-color: #fff; padding-bottom: 1%;  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3), 0px 0px 20px rgba(0, 0, 0, 0.2), 0px -3px 10px rgba(0, 0, 0, 0.1);overflow: auto; }
+.manage_finance .col-md-4 h4{text-align: center;}
+.manage_finance .col-md-8 h4{text-align: center;}
+/* Formulaire d'ajout de transaction */
+.manage_finance .col-md-8 .btn_col-md-8{float: right; margin-right: 1%; position: relative;}
+.manage_finance .col-md-8 .btn_col-md-8 .btn-secondary{float: right; margin-right: 1%; position: fixed; top: 22%; right: 5%; }
+.manage_finance form { display: flex; flex-direction: column; }
+.manage_finance .mb-3 { margin-bottom: 15px; }
+.manage_finance label { font-weight: bold; display: block; margin-bottom: 5px; }
+.manage_finance input { width: 78%; margin-left: 5%; padding: 1%; border: 1px solid #ccc; border-radius: 5px; }
+.manage_finance select { width: 80%; padding: 1%; border: 1px solid #ccc; border-radius: 5px; }
+.manage_finance table { margin-bottom: 3%; }
+.manage_finance button { background: #28a745; color: white; border: none; padding: 10px 15px; cursor: pointer; border-radius: 5px; transition: background 0.3s; }
+.manage_finance button:hover { background: #218838; }
+
+/* Tableau des transactions */
+.manage_finance table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.manage_finance th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
+.manage_finance th { background: linear-gradient(3deg, rgb(9, 2, 150) 0%, rgb(29, 3, 161) 0%, rgb(68, 137, 177) 100%); color: white; }
+.manage_finance tr:nth-child(even) { background: #f9f9f9; }
+.manage_finance tr:hover { background: #f1f1f1; }
+
+/* Boutons d'export */
+.manage_finance .btn-primary { background: #007bff; color: white; padding: 10px; border: none; cursor: pointer; border-radius: 5px; margin-right: 10px; }
+.manage_finance .btn-secondary { background: #fd6262; color: white; padding: 10px; border: none; cursor: pointer; border-radius: 5px; }
+.manage_finance .btn-primary:hover { background: #0056b3; }
+.manage_finance .btn-secondary:hover { background: #d90c0c; }
+
+/* Graphique */
+.manage_finance canvas { width: 100% !important; height: auto !important; margin-top: 20px; border-top: 2px solid black; background-color: #fff; box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3), 0px 0px 20px rgba(0, 0, 0, 0.2), 0px -3px 10px rgba(0, 0, 0, 0.1);}

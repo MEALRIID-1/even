@@ -1,0 +1,48 @@
+html{font-family: Arial, Helvetica, sans-serif;}
+*{box-sizing: border-box; padding: 0; margin: 0};
+header {background-color: #333;}
+header .navbar {display: flex; justify-content: space-between; align-items: center; padding: 0px 30px; }
+header .navbar .logo a{text-decoration: none; }
+header .navbar .logo span{color: #000; }
+header .navbar .logo .logo-title{font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ; color: red; font-weight: bold; font-size: 40px; border: 1px solid red; padding: 5px;margin: 10px 5px;}
+header .nav-links {list-style-type: none; display: flex; margin-left: 56%;}
+header .nav-links li {margin-left: 20px;  }
+header .nav-links a {color:#000; text-decoration: none; padding: 5px 10px;  transition: background-color 0.3s; }
+header .nav-links a:hover {background-color: #39c9c2de; border-radius: 5px; }
+header .kebab-menu {cursor: pointer; font-size: 25px; margin-left: 5%;}
+header .dropdown-content {display: none;border-radius: 5px;position: absolute;right: 0;top: 12%;  background-color: white; min-width: 160px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 1;}
+header .dropdown-content a {color: black; padding: 12px 16px; text-decoration: none; display: block;border-bottom: 1px solid #a7a6a6c0; }
+header .dropdown-content a:hover { background-color: #dad8d8; }
+main .baniere{display: flex; background-color: #000000; height: 85vh;}
+main .baniere .text_baniere{margin: 7% ; color: #fff;}
+main .baniere .text_baniere h1{font-size: 50px;}
+main .baniere .text_baniere p{font-size: 18px;}
+main .baniere .text_baniere .btn_event{width: 50%; height: 15%; font-size: 20px; border-radius: 5px; cursor: pointer; margin: 10% 22%; background-color: red; color: #fff;}
+main .baniere .img_baniere{margin: 3.5%  10% 5% 0;overflow: hidden; width: 184vh; height: 70vh;}
+main .baniere .img_baniere img{border-radius: 15px; width: 70vh; height:auto;}
+main .baniere .img_baniere #itemList {display: flex; list-style-type: none; padding: 0; margin: 0; transition: transform 0.5s ease;}
+main .fonctionnality{ margin-top: 2%;}
+main .fonctionnality h2{font-size: 40px; text-align: center;}
+main .fonctionnality .section_contain_1{background-image: url("../images/futuristic-dark-hexagon-pattern-with-red-lights-vector-51538848.jpg");text-align: center; background-size: cover;  background-position: center; background-repeat: no-repeat; background-attachment: fixed; background-color: rgba(0, 0, 0, 0.5);}
+main .fonctionnality .section_contain_1 .contain{display: flex; color: #bdbdbd; margin: 0 3% 5% 3%;}
+/* main .fonctionnality .section_contain_1 h3{font-size: 30px; color:red; } */
+main .fonctionnality .section_contain_1 h3{width: 100vh;text-shadow: 3px 3px 3px #000; font-size: 30px; color:red; position: relative; top: 0; right: -46px; border-width: 50px 0 50px 50px; border-style: solid; border-color: transparent transparent transparent red; }
+main .fonctionnality .section_contain_1 h4{margin-bottom: 8%; color: #fff;}
+main .fonctionnality .section_contain_1 p{font-size: 20px;}
+main .fonctionnality .section_contain_1 .contain .desciption_content_left{background-color:rgba(0,0,0,0.8); width: 210vh; height:60vh ; position: relative; padding: 5% 5%;}
+main .fonctionnality .section_contain_1 .contain .img_contain_right{background-color: red;  width: 100vh; position: relative;top: 6vh; right: 6vh; box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.2);}
+main .fonctionnality .section_contain_1 .contain .desciption_content_right{background-color: rgba(0,0,0,0.8); width: 210vh; height:60vh; position: relative; padding: 5% 5%;}
+main .fonctionnality .section_contain_1 .contain .img_contain_left{background-color: red;  width: 100vh; position: relative; bottom: 6vh; left: 6vh;  box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.2);z-index: 1;}
+main .fonctionnality .section_contain_1 .contain h4{font-size: 40px;}
+/* left: 194vh; top: 12vh; */
+main .qlte h3{font-size: 30px; text-align: center;}
+main .qlte .contain_qlte{display: flex; justify-content: space-between; margin: 2% 8% 5% 8%;}
+main .qlte .contain_qlte .contain{width: 50vh;}
+main .qlte .contain_qlte .contain h4{font-size: 20px;}
+main .qlte .contain_qlte .contain p{color: #333;}
+main .qlte .contain_qlte img{ margin-bottom: 3%; }
+main .partenaire h3{font-size: 30px; text-align: center; }
+main .partenaire .contain_partenaire{ background-color:rgba(0,0,0,0.8) ; display: flex; justify-content: center; align-items: center; padding: 2% 2%;}
+main .partenaire .contain_partenaire img{ width: 10vh; height: 5vh; margin-left: 7%; }
+main .btn_event_end{padding: 10vh 0 10vh 90vh; background-image: url('../images/images_1.jpg');}
+main .btn_event_end .btn_event{width: 35%; padding: 1%; font-size: 20px; border-radius: 5px; cursor: pointer;  background-color: red; color: #fff;}
